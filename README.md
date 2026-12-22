@@ -2,8 +2,6 @@
 
 I'm an AI engineer in London. I lead the evaluation of a production biomedical research agent, which mostly means deciding when an agent's output can be trusted: agent judges, calibration against human labels, and checks that run on every release. Before that I studied biomedical engineering at Imperial College London.
 
-The repositories below are the public part of that work, built on public data. Each one starts from a question, and its README says what was run, what the numbers are and where they stop.
-
 ## Projects
 
 - [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): when a coding agent's harness changes, did the agent get better or worse, and which change caused it? A blinded agent judge, run with Codex or the Claude Agent SDK, tested on 85 before/after pairs of the Codex CLI.

@@ -1,16 +1,20 @@
-# Sara Ghorayeb
+### Hi, I'm Sara
 
-I'm an AI engineer in London. I lead the evaluation of a production biomedical research agent, which mostly means deciding when an agent's output can be trusted: agent judges, calibration against human labels, and checks that run on every release. Before that I studied biomedical engineering at Imperial College London.
+I'm an AI engineer at GSK in London. I lead the evaluation of GSK's AI Scientist, an agent that R&D scientists use for their research, and I built the agentic judge we use to decide whether a new release is better than the last one.
 
-## Projects
+Before that, at GSK:
+1. Built a data auditor agent that investigates R&D datasets and writes the datasheets used in every AI accountability review;
+2. Worked on the fairness and robustness of medical imaging models, and co-authored [a paper on chest X-ray counterfactuals](https://arxiv.org/abs/2609.24879) (ICLR 2027);
+3. Data science with the commercial teams, and operational technology security.
 
-- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): when a coding agent's harness changes, did the agent get better or worse, and which change caused it? A blinded agent judge, run with Codex or the Claude Agent SDK, tested on 85 before/after pairs of the Codex CLI.
-- [trial-desk](https://github.com/saraghorayeb29/trial-desk): can people ask a medical registry questions in plain English without the model inventing numbers? The model only writes a validated query, so every number comes from ClinicalTrials.gov.
-- [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): do AI agents that write notes to themselves after each task actually get better at the job? A 670-session test of Hermes Agent's skill learning.
-- [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): if you ask several AI judges, are you getting several opinions or the same one repeated? Measured on 13 judges and human expert labels.
+I studied biomedical engineering at Imperial College London.
 
-## Paper
+Here's what I've built lately:
 
-- *Generating Chest X-Ray Counterfactuals by Specialising Foundation Image Models*, co-author. [arXiv:2609.24879](https://arxiv.org/abs/2609.24879)
+🔎 [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): an agent judge that compares two versions of a coding agent and reads the code to find what made the difference. Runs with Codex or the Claude Agent SDK.
 
-London. English, French, Arabic.
+🏥 [trial-desk](https://github.com/saraghorayeb29/trial-desk): ask ClinicalTrials.gov questions in plain English. The model writes the query and the registry gives the numbers.
+
+🧠 [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): experiments on whether Hermes Agent actually gets better by writing its own skills.
+
+⚖️ [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): checking when a panel of AI judges can be trusted, against human expert labels.

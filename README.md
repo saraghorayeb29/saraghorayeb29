@@ -1,15 +1,15 @@
 # Sara Ghorayeb
 
-I'm an AI engineer in London. I lead the evaluation of a production biomedical research agent, which mostly means deciding when an agent's output can be trusted: LLM judges, calibration against human labels, and checks that run on every release. Before that I studied biomedical engineering at Imperial College London.
+I'm an AI engineer in London. I lead the evaluation of a production biomedical research agent, which mostly means deciding when an agent's output can be trusted: agent judges, calibration against human labels, and checks that run on every release. Before that I studied biomedical engineering at Imperial College London.
 
-The repositories below are the public part of that kind of work, built on public data. Each README says what was run, what the numbers are and where they stop.
+The repositories below are the public part of that work, built on public data. Each one starts from a question, and its README says what was run, what the numbers are and where they stop.
 
 ## Projects
 
-- [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): pick a panel of LLM judges for a task from real verdicts, calibrate a judge against human labels on MT-bench, and compare majority vote with Dawid-Skene on crowd data.
-- [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): does an agent that writes its own notes after each task get better at those tasks? A 670-session test of Hermes Agent's skill learning.
-- [trial-desk](https://github.com/saraghorayeb29/trial-desk): plain-English questions over ClinicalTrials.gov. The model only writes a validated query, so every number comes from the registry.
-- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): compare two versions of an agent from their full traces, blind to which is which, and name the code change behind the difference.
+- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): when a coding agent's harness changes, did the agent get better or worse, and which change caused it? A blinded agent judge, run with Codex or the Claude Agent SDK, tested on 85 before/after pairs of the Codex CLI.
+- [trial-desk](https://github.com/saraghorayeb29/trial-desk): can people ask a medical registry questions in plain English without the model inventing numbers? The model only writes a validated query, so every number comes from ClinicalTrials.gov.
+- [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): do AI agents that write notes to themselves after each task actually get better at the job? A 670-session test of Hermes Agent's skill learning.
+- [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): if you ask several AI judges, are you getting several opinions or the same one repeated? Measured on 13 judges and human expert labels.
 
 ## Paper
 

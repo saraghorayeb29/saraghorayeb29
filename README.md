@@ -11,7 +11,7 @@ I studied biomedical engineering at Imperial College London.
 
 Here's what I've built lately:
 
-- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): trace-level pairwise evaluation of agent harness changes. A blinded agentic judge compares two releases and attributes behavioural regressions to the responsible code change, with Codex or the Claude Agent SDK as the judge backend.
-- [trial-desk](https://github.com/saraghorayeb29/trial-desk): natural-language querying over ClinicalTrials.gov with grounded tool use. The model emits a validated structured query plan, so every figure comes from the system of record rather than the model.
-- [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): evaluating self-improving agents. Controlled experiments on whether Hermes Agent's autonomous skill learning improves task performance, including on workflows the model cannot have seen in training.
-- [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): reliability of LLM-as-a-judge ensembles. Measures correlated errors across judge model families against human-labelled ground truth, and compares aggregation methods such as majority vote and Dawid-Skene.
+- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): an agentic judge that compares two versions of a coding agent from their full traces, then finds the code change behind the difference.
+- [trial-desk](https://github.com/saraghorayeb29/trial-desk): conversational search over live ClinicalTrials.gov data, with cited answers and a map of trial sites.
+- [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): controlled experiments on whether an agent gets better by writing its own skills.
+- [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): how often LLM judges make the same mistakes, and what that means for judge panels.

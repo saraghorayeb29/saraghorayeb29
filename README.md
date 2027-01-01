@@ -1,17 +1,12 @@
-### Hi, I'm Sara
+AI engineer in London building and evaluating agent systems.
 
-I'm an AI engineer at GSK in London. I lead the evaluation of GSK's AI Scientist, an agent that R&D scientists use for their research, and I built the agentic judge we use to decide whether a new release is better than the last one.
+I work on production AI agents and automated evaluation for agentic systems. Earlier work spanned applied ML, model robustness and fairness, and security. I co-authored [Generating Chest X-Ray Counterfactuals by Specialising Foundation Image Models](https://arxiv.org/abs/2609.24879) (ICLR 2027) and hold an MEng from Imperial College London.
 
-Before that, at GSK:
-1. Built a data auditor agent that investigates R&D datasets and writes the datasheets used in every AI accountability review;
-2. Worked on the fairness and robustness of medical imaging models, and co-authored [a paper on chest X-ray counterfactuals](https://arxiv.org/abs/2609.24879) (ICLR 2027);
-3. Data science with the commercial teams, and operational technology security.
+### Selected repositories
 
-I studied biomedical engineering at Imperial College London.
+- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): trace-level pairwise evaluation for coding agent harnesses, using an agentic judge to inspect full traces and Git diffs to isolate the code change behind a regression.
+- [trial-desk](https://github.com/saraghorayeb29/trial-desk) ([live demo](https://saraghorayeb.dev/trial-desk/)): tool-using search agent over ClinicalTrials.gov with validated tool calls, cited answers, and a map interface.
+- [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): measures correlated errors across LLM-as-a-judge ensembles against human labels and compares majority vote against Dawid-Skene.
+- [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): controlled evaluation of whether self-improving agents retain and apply learned skills on unseen tasks.
 
-Here's what I've built lately:
-
-- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): trace-level pairwise evaluation of agent harness changes. A blinded agentic judge compares two releases and attributes behavioural regressions to the responsible code change, with Codex or the Claude Agent SDK as the judge backend.
-- [trial-desk](https://github.com/saraghorayeb29/trial-desk): natural-language querying over ClinicalTrials.gov with grounded tool use. The model emits a validated structured query plan, so every figure comes from the system of record rather than the model.
-- [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): evaluating self-improving agents. Controlled experiments on whether Hermes Agent's autonomous skill learning improves task performance, including on workflows the model cannot have seen in training.
-- [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): reliability of LLM-as-a-judge ensembles. Measures correlated errors across judge model families against human-labelled ground truth, and compares aggregation methods such as majority vote and Dawid-Skene.
+Contact: [LinkedIn](https://www.linkedin.com/in/sara-ghorayeb-30882b197/) · `saracelesteghorayeb@hotmail.com`

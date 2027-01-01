@@ -9,4 +9,4 @@ I work on production AI agents and automated evaluation for agentic systems. Ear
 - [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): measures correlated errors across LLM-as-a-judge ensembles against human labels and compares majority vote against Dawid-Skene.
 - [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): controlled evaluation of whether self-improving agents retain and apply learned skills on unseen tasks.
 
-Contact: [LinkedIn](https://www.linkedin.com/in/sara-ghorayeb-30882b197/) · `saracelesteghorayeb@hotmail.com`
+

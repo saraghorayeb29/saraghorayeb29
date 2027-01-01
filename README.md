@@ -4,7 +4,7 @@ I work on production AI agents and automated evaluation for agentic systems. Ear
 
 ### Selected repositories
 
-- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): trace-level pairwise evaluation for coding agent harnesses, using an agentic judge to inspect full traces and Git diffs to isolate the code change behind a regression.
+- [deep-evaluator](https://github.com/saraghorayeb29/deep-evaluator): trace-level pairwise evaluation for coding agent harnesses (Codex, Claude Code, Hermes Agent, and Inspect AI `.eval` logs), using an agentic judge to inspect full traces and Git diffs to isolate the code change behind a regression.
 - [trial-desk](https://github.com/saraghorayeb29/trial-desk) ([live demo](https://saraghorayeb.dev/trial-desk/)): tool-using search agent over ClinicalTrials.gov with validated tool calls, cited answers, and a map interface.
 - [verdict-aggregation](https://github.com/saraghorayeb29/verdict-aggregation): measures correlated errors across LLM-as-a-judge ensembles against human labels and compares majority vote against Dawid-Skene.
 - [hermes-evals](https://github.com/saraghorayeb29/hermes-evals): controlled evaluation of whether self-improving agents retain and apply learned skills on unseen tasks.
